@@ -8,6 +8,9 @@
 
 With ```alias dc='docker-compose'``` the docker-compose file (in the current directory) can be run with: ```dc up```
 
+```dc stop``` will stop services/networks named in current directory's docker-compose file
+
+```dc down``` will stop and remove all services/networks named in current directory's docker-compose file
 
 With ```
 dexec1() {
