@@ -8,3 +8,8 @@ Useful links:
 
 [Express](https://expressjs.com/)
 
+[discord.js](https://github.com/hydrabolt/discord.js)
+
+[pubg-api-redis](https://github.com/javilobo8/pubg-api-redis)
+
+[pubgtracker.com site api](https://pubgtracker.com/site-api)
